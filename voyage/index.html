@@ -403,6 +403,36 @@ footer b{color:var(--ink)}
 .route .r1c{font-size:12.5px;color:var(--ink2);margin-top:3px;letter-spacing:.06em}
 .route .r2{font-size:13px;color:var(--ink2);margin-top:8px;line-height:1.85}
 
+/* ===== 首页航路与航海小队 ===== */
+.home-route{margin:20px 2px 25px;padding:2px 0}
+.home-route .route{width:100%;max-width:640px}
+.voy-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);margin-bottom:10px}
+.voy-summary>div{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 5px;color:var(--ink3)}
+.voy-summary>div+div{border-left:1px solid var(--hair2)}
+.voy-summary strong{font:900 clamp(24px,4vw,36px)/1 var(--num);color:var(--red)}
+.voy-summary span{font:800 13px/1.4 var(--head);letter-spacing:.05em}
+.voy-note{font-size:12px;line-height:1.7;color:var(--ink2);margin:0 0 18px}
+.voy-group{margin:20px 0 28px}
+.voy-group-title{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:5px 1px 6px;border-top:3px double var(--ink);border-bottom:1px solid var(--ink);margin-bottom:10px}
+.voy-group-title strong{font:900 24px/1.2 var(--head);letter-spacing:.15em;color:var(--red)}
+.voy-group-title span{font-size:12px;color:var(--ink3);text-align:right}
+.voy-team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.voy-team-card{min-width:0;border:1px solid var(--ink);background:rgba(255,251,240,.2)}
+.voy-team-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:var(--ink2);color:var(--paper)}
+.voy-team-label{font-size:10px;letter-spacing:.12em;opacity:.8}
+.voy-team-head h4{font:900 27px/1.05 var(--head);letter-spacing:.06em;margin-top:3px;overflow-wrap:anywhere}
+.voy-division{font:800 12px/1.35 var(--head);text-align:right;opacity:.88}
+.voy-member{display:grid;grid-template-columns:44px minmax(0,1fr) 38px;align-items:center;gap:8px;padding:9px 10px;border-top:1px solid var(--hair);font-size:13px;line-height:1.4}
+.voy-member-label{font:800 11px/1.35 var(--head);color:var(--ink3);background:rgba(29,22,17,.06);padding-top:6px;padding-bottom:6px}
+.voy-role{font:800 12px/1.4 var(--head);color:var(--ink2)}
+.voy-id{min-width:0;overflow-wrap:anywhere;font-weight:600}
+.voy-fee{font:700 14px/1 var(--num);text-align:right}
+.voy-member-label span:last-child{text-align:right}
+.voy-captain{display:inline-block;vertical-align:middle;border:1px solid var(--red);color:var(--red);font:900 9px/1.25 var(--head);padding:1px 3px;margin-left:4px;white-space:nowrap}
+.voy-team-total{display:flex;justify-content:space-between;align-items:center;border-top:3px double var(--ink);padding:7px 10px;color:var(--ink2);font:800 12px/1.3 var(--head)}
+.voy-team-total strong{color:var(--red);font:900 19px/1 var(--num)}
+@media(max-width:720px){.voy-team-grid{grid-template-columns:1fr;gap:12px}.home-route{margin-top:18px;margin-bottom:20px}}
+
 /* ===== 响应式 ===== */
 @media(max-width:1000px){
   .plate{grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;padding:18px 20px}
@@ -561,11 +591,29 @@ html{background-color:#171815;background-image:linear-gradient(100deg,#171815d9,
     <p class="h-capline"><b>注</b>四皇：本期 5 场以上的召唤师按悬赏金取前 4 名（手配書见上一页），前 3 即 TOP3。海贼王之位虚位以待，联赛结束授予 FMVP。</p>
   </section>
 
+  <section class="home-route" id="home-route" aria-label="伟大航路"><div class="route">
+      <svg viewBox="0 0 200 200" role="img" aria-label="记录指针">
+        <circle cx="100" cy="100" r="94" fill="#8a5a33" stroke="#3b2412" stroke-width="4"/>
+        <circle cx="100" cy="100" r="84" fill="#f4e7c8" stroke="#3b2412" stroke-width="2"/>
+        <circle cx="100" cy="100" r="76" fill="none" stroke="#b89466" stroke-width="1.5" stroke-dasharray="2 5"/>
+        <g fill="#3b2412" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="17" text-anchor="middle"><text x="100" y="40">N</text><text x="164" y="106">E</text><text x="100" y="172">S</text><text x="36" y="106">W</text></g>
+        <path d="M100 50 L108 100 L100 150 L92 100 Z M50 100 L100 92 L150 100 L100 108 Z" fill="#e0c27a" opacity=".55"/>
+        <g class="ndl"><path d="M100 30 L109 100 L91 100 Z" fill="#a33b2a"/><path d="M100 170 L109 100 L91 100 Z" fill="#3b2412"/></g>
+        <circle cx="100" cy="100" r="8" fill="#e0c27a" stroke="#3b2412" stroke-width="2.5"/>
+        <ellipse cx="78" cy="66" rx="30" ry="14" fill="#fff" opacity=".28" transform="rotate(-30 78 66)"/>
+      </svg>
+      <h3><ruby lang="ja">偉大なる航路<rt>グランドライン</rt></ruby></h3>
+      <div class="rh">伟大航路 · 赛制</div>
+      <div class="r1" lang="ja">ログポース記録中……</div>
+      <div class="r1c">战队分组已公开 · 航线待揭晓</div>
+      <div class="r2">航海小队分组已公布。赛程、晋级路线待公布后继续更新。<br>海贼王之位，留给联赛的 FMVP。</div>
+    </div></section>
+
   <div id="me"></div>
 
   <nav class="tabs" role="tablist">
     <button class="tab on" data-t="board" role="tab"><span class="ti"><i>No.1</i><span class="ja" lang="ja">懸賞金総覧</span></span>悬赏总榜</button>
-    <button class="tab" data-t="route" role="tab"><span class="ti"><i>No.2</i><span class="ja" lang="ja">グランドライン</span></span>伟大航路</button>
+    <button class="tab" data-t="teams" role="tab"><span class="ti"><i>No.2</i><span class="ja" lang="ja">航海小隊</span></span>航海小队</button>
     <button class="tab" data-t="pos" role="tab"><span class="ti"><i>No.3</i><span class="ja" lang="ja">レーン別戦力</span></span>分路战力</button>
     <button class="tab" data-t="fun" role="tab"><span class="ti"><i>No.4</i><span class="ja" lang="ja">酒場の噂</span></span>酒馆趣闻</button>
     <button class="tab" data-t="games" role="tab"><span class="ti"><i>No.5</i><span class="ja" lang="ja">航海日誌</span></span>航海日志</button>
@@ -583,23 +631,91 @@ html{background-color:#171815;background-image:linear-gradient(100deg,#171815d9,
       <div class="tbl" id="tbl"></div>
       <div class="wall" id="wall" hidden></div>
     </section>
-    <section class="panel" id="p-route"><div class="route">
-      <svg viewBox="0 0 200 200" role="img" aria-label="记录指针">
-        <circle cx="100" cy="100" r="94" fill="#8a5a33" stroke="#3b2412" stroke-width="4"/>
-        <circle cx="100" cy="100" r="84" fill="#f4e7c8" stroke="#3b2412" stroke-width="2"/>
-        <circle cx="100" cy="100" r="76" fill="none" stroke="#b89466" stroke-width="1.5" stroke-dasharray="2 5"/>
-        <g fill="#3b2412" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="17" text-anchor="middle"><text x="100" y="40">N</text><text x="164" y="106">E</text><text x="100" y="172">S</text><text x="36" y="106">W</text></g>
-        <path d="M100 50 L108 100 L100 150 L92 100 Z M50 100 L100 92 L150 100 L100 108 Z" fill="#e0c27a" opacity=".55"/>
-        <g class="ndl"><path d="M100 30 L109 100 L91 100 Z" fill="#a33b2a"/><path d="M100 170 L109 100 L91 100 Z" fill="#3b2412"/></g>
-        <circle cx="100" cy="100" r="8" fill="#e0c27a" stroke="#3b2412" stroke-width="2.5"/>
-        <ellipse cx="78" cy="66" rx="30" ry="14" fill="#fff" opacity=".28" transform="rotate(-30 78 66)"/>
-      </svg>
-      <h3><ruby lang="ja">偉大なる航路<rt>グランドライン</rt></ruby></h3>
-      <div class="rh">伟大航路 · 赛制</div>
-      <div class="r1" lang="ja">ログポース記録中……</div>
-      <div class="r1c">记录指针校准中 · 航线尚未公开</div>
-      <div class="r2">赛制还没公布。公布后这里会画出航线（分组、赛程、晋级路线）。<br>海贼王之位，留给联赛的 FMVP。</div>
-    </div></section>
+    <section class="panel" id="p-teams" aria-labelledby="teams-heading">
+      <div class="subh" id="teams-heading">航海小队 <span class="guess">第四届四群联赛 · 战队分组</span></div>
+      <div class="voy-summary"><div><strong>4</strong><span>比赛分组</span></div><div><strong>16</strong><span>航海小队</span></div><div><strong>80</strong><span>参赛船员</span></div></div>
+      <p class="voy-note">每组四支战队，成员按最终位置排列，红色标识为队长。费用及队伍合计以最新战队分组表为准。</p>
+      <section class="voy-group" aria-label="A组"><div class="voy-group-title"><strong>A组</strong><span>4 支战队 · 20 名船员</span></div><div class="voy-team-grid"><article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>ROG</h4></div><span class="voy-division">咕咕赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">Zeus#88884</span><span class="voy-fee">16.5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">听风讲她的故事#37523<span class="voy-captain">队长</span></span><span class="voy-fee">6</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">树中叶＃85270</span><span class="voy-fee">18.5</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">pear#56646</span><span class="voy-fee">5.5</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">小薇来信#23949</span><span class="voy-fee">8.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>FDJ</h4></div><span class="voy-division">爱情公寓赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">我等打野你在等啥#82687</span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">fishball#11381</span><span class="voy-fee">22</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">不存在的麻衣学姐#22496</span><span class="voy-fee">6</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">焦泥座人金克斯#71580</span><span class="voy-fee">8</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">圆圆居#80711<span class="voy-captain">队长</span></span><span class="voy-fee">3</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>46</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>PHT</h4></div><span class="voy-division">下雨赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">MMZ#16948</span><span class="voy-fee">9</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">蔡徐坤14120</span><span class="voy-fee">16</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">ShwMaker#95570<span class="voy-captain">队长</span></span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">丹枫晚#56010</span><span class="voy-fee">10</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">404#86645</span><span class="voy-fee">13</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>DDD</h4></div><span class="voy-division">妙妙屋赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">几分丧#35130<span class="voy-captain">队长</span></span><span class="voy-fee">5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">柑橘乌云#71166</span><span class="voy-fee">6</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">我是你的布洛芬丶#70485</span><span class="voy-fee">17</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">宝贝青儿、#52819</span><span class="voy-fee">18</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">摆烂就学刚子哥</span><span class="voy-fee">6</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>52</strong></div></article></div></section>
+<section class="voy-group" aria-label="B组"><div class="voy-group-title"><strong>B组</strong><span>4 支战队 · 20 名船员</span></div><div class="voy-team-grid"><article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>DWY</h4></div><span class="voy-division">咕咕赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">鸡蛋汉堡#25809</span><span class="voy-fee">9.5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">Serein#20205<span class="voy-captain">队长</span></span><span class="voy-fee">5</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">良人与苦瓜大王#99293</span><span class="voy-fee">22</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">uzi#40185</span><span class="voy-fee">5.5</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">愿你爱我岁岁年年#16662</span><span class="voy-fee">13</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>CSN</h4></div><span class="voy-division">爱情公寓赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">半兽人的床边故事#32822</span><span class="voy-fee">12.5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">Rue#00520</span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">不祥之刃#74859</span><span class="voy-fee">4.5</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">糯米欧与猪泥耶#74243</span><span class="voy-fee">6</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">爱吃芒果#88558<span class="voy-captain">队长</span></span><span class="voy-fee">6.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>36.5</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>Luck</h4></div><span class="voy-division">下雨赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">枫语倦#74076<span class="voy-captain">队长</span></span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">耀眼星光不及你</span><span class="voy-fee">6.5</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">喵三三丶#61664</span><span class="voy-fee">12</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">Sober#45912</span><span class="voy-fee">13</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">小鹿挽#51457</span><span class="voy-fee">16.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>YXZ</h4></div><span class="voy-division">妙妙屋赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">命定之死#71129<span class="voy-captain">队长</span></span><span class="voy-fee">4.5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">Theshy#42130</span><span class="voy-fee">6</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">叶云秋#49302</span><span class="voy-fee">9</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">浪漫又麻煩#13767</span><span class="voy-fee">14</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">花仙兽开花＃5555</span><span class="voy-fee">21.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article></div></section>
+<section class="voy-group" aria-label="C组"><div class="voy-group-title"><strong>C组</strong><span>4 支战队 · 20 名船员</span></div><div class="voy-team-grid"><article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>MIMI</h4></div><span class="voy-division">咕咕赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">s1mplego#71348</span><span class="voy-fee">9</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">满怀发烧情#38682</span><span class="voy-fee">14</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">Mochi#17985</span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">小薯咪#44539<span class="voy-captain">队长</span></span><span class="voy-fee">14</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">古德咪咪妮#95284</span><span class="voy-fee">3</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>47</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>NSB</h4></div><span class="voy-division">爱情公寓赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">糖炒苏沫沫#68583</span><span class="voy-fee">26</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">糖黑子</span><span class="voy-fee">4.5</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">锐锐不雯#53416</span><span class="voy-fee">10.5</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">小刘可有可无<span class="voy-captain">队长</span></span><span class="voy-fee">7.5</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">肥肥鲨#77496</span><span class="voy-fee">6.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>XYSL</h4></div><span class="voy-division">下雨赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">Sonyegon#81507</span><span class="voy-fee">8</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">怪井迟#56078</span><span class="voy-fee">9.5</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">想你总下雨#21274<span class="voy-captain">队长</span></span><span class="voy-fee">5.5</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">小枣小枣#0520</span><span class="voy-fee">20.5</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">刘兮雅22450</span><span class="voy-fee">5.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>49</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>PLH</h4></div><span class="voy-division">妙妙屋赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">reqaaaa#75017</span><span class="voy-fee">10</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">水煮鱼#47194</span><span class="voy-fee">14</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">纯粹的不完整BB#37062<span class="voy-captain">队长</span></span><span class="voy-fee">4</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">华浅儿#77827</span><span class="voy-fee">8</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">T1Faker#00520</span><span class="voy-fee">19</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article></div></section>
+<section class="voy-group" aria-label="D组"><div class="voy-group-title"><strong>D组</strong><span>4 支战队 · 20 名船员</span></div><div class="voy-team-grid"><article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>IUV</h4></div><span class="voy-division">咕咕赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">雨下一整晚#24031</span><span class="voy-fee">6</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">野区练习生#85455</span><span class="voy-fee">14</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">枣泥糕uwu#74688</span><span class="voy-fee">4.5</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">莲如雨止#00520</span><span class="voy-fee">15</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">iveniveniven#83132<span class="voy-captain">队长</span></span><span class="voy-fee">6.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>46</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>Dzpd</h4></div><span class="voy-division">爱情公寓赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">祈愿家国永安#54394</span><span class="voy-fee">6.5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">樱桃小丸犊子丶#80836</span><span class="voy-fee">18</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">贪睡小猫#23708</span><span class="voy-fee">3.5</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">T1｜BUG#0520<span class="voy-captain">队长</span></span><span class="voy-fee">6.5</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">贪睡小鼠#48088</span><span class="voy-fee">6</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>40.5</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>GXY</h4></div><span class="voy-division">下雨赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">小学生坑大神啦#17192</span><span class="voy-fee">9.5</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">不失联的爱#12516</span><span class="voy-fee">5.5</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">倾慕璃#66213<span class="voy-captain">队长</span></span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">哈西米#0520</span><span class="voy-fee">24.5</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">就他妈你叫霞洛啊#24396</span><span class="voy-fee">8.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article>
+<article class="voy-team-card"><div class="voy-team-head"><div><span class="voy-team-label">航海小队</span><h4>DAN</h4></div><span class="voy-division">妙妙屋赛区</span></div><div class="voy-member voy-member-label"><span>位置</span><span>船员</span><span>费用</span></div><div class="voy-member"><span class="voy-role">上单</span><span class="voy-id">7iovo#32110</span><span class="voy-fee">8</span></div>
+<div class="voy-member"><span class="voy-role">打野</span><span class="voy-id">ruiw林峰#83827</span><span class="voy-fee">9.5</span></div>
+<div class="voy-member"><span class="voy-role">中单</span><span class="voy-id">不将就#34291<span class="voy-captain">队长</span></span><span class="voy-fee">7</span></div>
+<div class="voy-member"><span class="voy-role">ADC</span><span class="voy-id">风会代替我吧#20551</span><span class="voy-fee">10</span></div>
+<div class="voy-member"><span class="voy-role">辅助</span><span class="voy-id">小鹿乱撞1th#16741</span><span class="voy-fee">20.5</span></div><div class="voy-team-total"><span>小队费用合计</span><strong>55</strong></div></article></div></section>
+    </section>
     <section class="panel" id="p-pos">
       <div class="subh">分位置战力榜 <span class="guess">按每人最常打的位置归类 · 至少 3 场</span></div>
       <div class="rolegrid" id="rolegrid"></div>
