@@ -21827,7 +21827,7 @@ var WT={
   // WANTED: Times-style bold, wide (ink ≈ 4.5 : 1 like the printed posters), heavy stems
   wanted:{fam:WANT_F,wt:700,size:112,ls:0,mode:"fill",maxW:336,sxMin:.5,sxMax:1.3,sy:1,stroke:1.7},
   doa:{fam:SERIF,wt:700,size:38,ls:.04,mode:"fill",maxW:292,sxMin:.5,sxMax:1.3,stroke:1.1},
-  name:{fam:NAME_F,wt:800,size:76,ls:.01,mode:"name",maxW:276,sy:1,stroke:.25,cjkStroke:.2},
+  name:{fam:NAME_F,wt:800,size:76,ls:.01,mode:"name",maxW:274,maxH:60,sy:1,stroke:.25,cjkStroke:.2},
   marine:{fam:SERIF_COND,wt:800,size:38,ls:0,mode:"shrink",maxW:98,sxMin:.5,sy:1,stroke:.4},
   fine:{fam:SERIF,wt:700,size:6.3,ls:0,mode:"fill",maxW:190,sxMin:.25,sxMax:1.8,stroke:0}
 };
@@ -21839,9 +21839,13 @@ function fitText(T,text,extraW){
   if(T.mode==="name"){
     // Preserve the natural glyph proportions: fit long names by reducing the font size in both dimensions.
     if(cjk)size*=.78;
+    size=Math.min(size,T.maxH||size);
     ls=(T.ls||0)*size;
-    var natural=tw(fontOf(T,size),text)+ls*Math.max(0,n-1)+(extraW||0);
-    if(natural>T.maxW){var k=T.maxW/Math.max(1,natural);size*=k;ls*=k}
+    MC.font=fontOf(T,size);
+    var m=MC.measureText(text),natural=m.width+ls*Math.max(0,n+1)+(extraW||0);
+    var inkH=(m.actualBoundingBoxAscent||0)+(m.actualBoundingBoxDescent||0);
+    var k=Math.min(1,T.maxW/Math.max(1,natural),(T.maxH||size)/Math.max(1,inkH||size));
+    size*=k;ls*=k;
     var ns=cjk&&T.cjkStroke?T.cjkStroke:(T.stroke||0);
     return{font:fontOf(T,size),size:size,ls:ls,sx:1,sy:1,stroke:ns*size/T.size};
   }
@@ -21891,10 +21895,10 @@ function avatarUrl(name){
 /* Use the same player photo in the ranking, player profile, and personal card. */
 function avatarHtml(name,extraStyle){
   var u=avatarUrl(name),s="background:"+avBg(name)+(extraStyle?";"+extraStyle:"");
-  return '<div class="av" style="'+esc(s)+'"><span>'+esc(first(name))+'</span>'+(u?'<img alt="" loading="lazy" decoding="async" src="'+esc(u)+'" onerror="this.remove()">':"")+'</div>';
+  return '<div class="av" style="'+esc(s)+'"><span>'+esc(first(name))+'</span>'+(u?'<img alt="" loading="eager" decoding="async" src="'+esc(u)+'" onload="this.previousElementSibling.hidden=true" onerror="this.remove()">':"")+'</div>';
 }
 var WPC={}; // per-text fit cache (cleared when fonts finish loading)
-function nameCss(nm){return WPC["n"+nm]||(WPC["n"+nm]=specCss(fitText(WT.name,nm)))}
+function nameCss(nm){return WPC["n"+nm]||(WPC["n"+nm]=specCss(fitText(WT.name,nm))+";line-height:1;font-stretch:normal;transform:none")}
 function btyHtml(txt){
   if(WPC["b"+txt])return WPC["b"+txt];
   var o=btySpec(txt,WPL.bty.w);
