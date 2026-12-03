@@ -467,6 +467,7 @@ function renderHeader(){
   $("#sub").textContent=(ST.raw.region||"")+" · "+(first?first.time.slice(5,10):"")+" ~ "+(last?last.time.slice(5,10):"")+" · 不定期更新";
   $("#mc").textContent="📝 "+ms.length+" 场对局";$("#pc").textContent="👥 "+V.list.length+" 位召唤师";
   $("#src").textContent="数据：入库日志对应的对局详情（"+(ST.raw.region||"")+"）。只反映本手账收录的内战，不代表排位水平。";
+  if(ST.raw.roleVerification&&ST.raw.roleVerification.inferred)$("#src").textContent+=" 新增对局中 "+ST.raw.roleVerification.inferred+" 条分路为同队位置推定，已在战报标注。";
 }
 function renderMe(){
   var box=$("#me");var p=ST.me&&V.by[ST.me];
@@ -536,7 +537,7 @@ function renderGames(){
   $("#games").innerHTML=ms.slice(0,ST.shown).map(function(m){
     var best=m.players.reduce(function(a,b){return b.score>a.score?b:a}),los=m.players.filter(function(p){return!p.win}),svp=los.length?los.reduce(function(a,b){return b.score>a.score?b:a}):null;
     function team(t){var P=m.players.filter(function(p){return p.team===t}),w=P.some(function(p){return p.win}),k=P.reduce(function(s,p){return s+p.k},0);
-      return'<div class="team '+(w?"w":"l")+'"><div class="th">'+(w?"🎉 胜利":"🍂 失败")+' · '+k+' 杀</div>'+P.map(function(p){return'<div class="p" data-n="'+esc(p.name)+'"><span>'+(p.champ?'<span class="muted">'+esc(p.champ)+'</span> ':'')+esc(short(p.name))+(p===best?'<span class="stamp s-yel">MVP</span>':p===svp?'<span class="stamp s-lav">SVP</span>':"")+'</span><span class="n muted">'+p.k+'/'+p.d+'/'+p.a+'</span><span class="n">'+f(p.score,1)+'</span></div>'}).join("")+'</div>'}
+      return'<div class="team '+(w?"w":"l")+'"><div class="th">'+(w?"🎉 胜利":"🍂 失败")+' · '+k+' 杀</div>'+P.map(function(p){return'<div class="p" data-n="'+esc(p.name)+'"><span>'+(p.champ?'<span class="muted">'+esc(p.champ)+'</span> ':'')+esc(short(p.name))+(p.roleInferred?'<span class="stamp s-lav" title="同队其余位置推定，待核验">'+esc(p.role)+'·推定</span>':"")+(p===best?'<span class="stamp s-yel">MVP</span>':p===svp?'<span class="stamp s-lav">SVP</span>':"")+'</span><span class="n muted">'+p.k+'/'+p.d+'/'+p.a+'</span><span class="n">'+f(p.score,1)+'</span></div>'}).join("")+'</div>'}
     return'<div class="mt"><div class="hd"><b>'+esc(m.mode||"内战")+'</b><span class="n">'+esc(m.time.slice(5,16))+'</span>'+(m.minutes?'<span>⏱ '+f(m.minutes,1)+' 分钟</span>':"")+'<span class="sc muted">右侧数字＝本场评分</span></div><div class="teams">'+team(1)+team(2)+'</div></div>'}).join("")||'<div class="empty">本期还没有战报</div>';
   $("#more").style.display=ST.shown>=ms.length?"none":"block";
 }
