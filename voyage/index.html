@@ -21931,9 +21931,9 @@ function posterInner(o){
     '<div class="wp-b wp-marine"><span>MARINE</span></div></div>';
 }
 function posterData(p){return{seed:p.name,name:short(p.name),sil:hash32(short(p.name)+"s")%HAIRS.length,url:avatarUrl(p.name),bounty:berryLong(p.rating)}}
-function posterHtml(p,rk,cls,cap){
-  return '<div class="wp-card'+(cls?" "+cls:"")+(p.name===ST.me?" mine":"")+'" data-n="'+esc(p.name)+'"><div class="wp-lbl">'+esc(short(p.name))+'</div>'+
-    '<div class="wp-box"><span class="wp-rk n r'+(rk<=3?rk:0)+'">'+rk+'</span>'+posterInner(posterData(p))+'</div>'+(cap?'<div class="wp-cap">'+cap+'</div>':'')+'</div>';
+function posterHtml(p,rk,cls,cap,onlyPoster){
+  return '<div class="wp-card'+(cls?" "+cls:"")+(p.name===ST.me?" mine":"")+'" data-n="'+esc(p.name)+'">'+(onlyPoster?'':'<div class="wp-lbl">'+esc(short(p.name))+'</div>')+
+    '<div class="wp-box"><span class="wp-rk n r'+(rk<=3?rk:0)+'">'+rk+'</span>'+posterInner(posterData(p))+'</div>'+(!onlyPoster&&cap?'<div class="wp-cap">'+cap+'</div>':'')+'</div>';
 }
 function titleChip(p){return'<span class="wp-t" style="--c:'+TIER_C[p.tier]+'">'+TT[p.tier]+'</span>'}
 /* --k = rendered width / 360, per poster box (hidden panels report 0 → skipped, redone on show) */
@@ -22076,7 +22076,7 @@ function renderHero(){
   $("#hkick").innerHTML='<span class="pre">海軍本部発表 · </span>'+(Y.length?'懸賞金 '+jpBerry(bounty1(Y[0].rating)):'四皇 空席');
   $("#hhead").innerHTML=Y.length?'新世界四皇诞生！<em>'+esc(short(Y[0].name))+'</em> <span class="nw2">悬赏 <em class="n">'+f(bounty1(Y[0].rating),1)+'</em> 亿</span>':'新世界四皇席位 虚位以待';
   $("#hyonko").innerHTML=Y.length?Y.map(function(p,i){
-    return posterHtml(p,i+1,i<3?"wp-top p"+(i+1):"",titleChip(p)+'<b class="n by">'+f(bounty1(p.rating),1)+'</b><small>亿</small><br><span>'+p.w+'胜'+p.l+'负</span>')}).join("")
+    return posterHtml(p,i+1,i<3?"wp-top p"+(i+1):"",null,true)}).join("")
     :'<p class="muted" style="grid-column:1/-1;text-align:center;color:#cbbd9f">还没有人打满 5 场，四皇席位空着</p>';
   $("#hking").innerHTML='<div class="wp-card"><div class="wp-lbl" lang="ja">海賊王</div><div class="wp-box">'+
     posterInner({seed:"海贼王",name:"？？？",initial:"",av:"#cfc4ad",url:"",bounty:KING_BTY,king:true})+'</div>'+
