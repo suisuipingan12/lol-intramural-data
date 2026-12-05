@@ -1,391 +1,1161 @@
 {
-  "updated": "2026-12-03",
-  "source": "第四届拍卖名单定费截图 + 原有已核对拍卖起航分",
-  "formula": "起航分=1500+60×(定费−6); 初始赏金=15×2^((起航分−1500)/200) 亿; 已参赛使用现有 Glicko-2 日结算法; 未参赛不参与正式排名",
-  "scope": "分阶段录入，未读取清楚的图片行不新增档案。",
-  "confirmedCount": 65,
+  "updated": "2026-12-05",
+  "source": "咕咕电竞第四届四群联赛战队分组.xlsx（第四届选人表存档 + 正式分组表）+ 历史已核对定费",
+  "formula": "起航分=1500+60×(定费−6); 初始赏金=15×2^((起航分−1500)/200) 亿; 已参赛使用现有 Glicko-2 日结算法; 未参赛按定费生成初始赏金，不参与正式排名",
+  "scope": "已完整核对第四届全部拍卖队长(16人)、拍卖池成员(91人，小薯咪以队长定费为准)、替补(6人)及历史定费档案(2人)。",
+  "confirmedCount": 115,
   "rows": [
-    {
-      "gameId": "蓝风铃#94187",
-      "fee": 7,
-      "startRating": 1560,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "良人与苦瓜大王#99293",
-      "fee": 8,
-      "startRating": 1620,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "T1丨BUG#0520",
-      "fee": 6.5,
-      "startRating": 1530,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "我等打野你在等啥#82687",
-      "fee": 6.5,
-      "startRating": 1530,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "小刘可有可无#14489",
-      "fee": 7.5,
-      "startRating": 1590,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "小薇来信#23949",
-      "fee": 6.5,
-      "startRating": 1530,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "甜心奶糖酱丶#97558",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "小鹿乱撞1th#16741",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "满怀发烧情#38682",
-      "fee": 7,
-      "startRating": 1560,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "焦泥座人金克斯#71580",
-      "fee": 6.5,
-      "startRating": 1530,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "不将就#34291",
-      "fee": 7,
-      "startRating": 1560,
-      "source": "existing verified fee prior"
-    },
     {
       "gameId": "小薯咪#44539",
       "fee": 3,
       "startRating": 1320,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "樱桃小丸犊子丶#80836",
-      "fee": 7.5,
-      "startRating": 1590,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "糖炒苏沫沫#68583",
-      "fee": 7.5,
-      "startRating": 1590,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "命定之死#71129",
-      "fee": 4.5,
-      "startRating": 1410,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "听风讲她的故事#37523",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "圆圆居#80711",
-      "fee": 3,
-      "startRating": 1320,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "怎么会舍得放弃i#45111",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "贪吃乌云#50063",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "华浅儿#77827",
-      "fee": 7,
-      "startRating": 1560,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "atgr1584#14177",
-      "fee": 3.5,
-      "startRating": 1350,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "困了鱼#56417",
-      "fee": 4.5,
-      "startRating": 1410,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "树中叶#85270",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "不存在的麻衣学姐#22496",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "uuu#0520",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "Mochi#17985",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "南京土菜主#37922",
-      "fee": 7,
-      "startRating": 1560,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "花仙兽开花#5555",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "摆烂就学刚子哥#34323",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "vae#78484",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
+      "group": "队长",
+      "row": 1,
+      "pos": "辅助",
+      "tier": "大师200",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "IvenivenIven#83132",
       "fee": 6.5,
       "startRating": 1530,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "鸡蛋汉堡#25809",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "风会代替我吧#20551",
-      "fee": 6.5,
-      "startRating": 1530,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "菊花散一桌#23515",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "小学生坑大神啦#17192",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "几分丧#35130",
-      "fee": 5,
-      "startRating": 1440,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "锐锐不雯#53416",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "MMZ#16948",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "一个养蝉的男人#72382",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "existing verified fee prior"
+      "group": "队长",
+      "row": 2,
+      "pos": "辅助",
+      "tier": "大师300",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "iveniveniven#83132"
     },
     {
       "gameId": "Serein#20205",
       "fee": 5,
       "startRating": 1440,
-      "source": "existing verified fee prior"
+      "group": "队长",
+      "row": 3,
+      "pos": "主打野副中单",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
-      "gameId": "樱花雨#99357",
+      "gameId": "听风讲她的故事#37523",
       "fee": 6,
       "startRating": 1500,
-      "source": "existing verified fee prior"
+      "group": "队长",
+      "row": 4,
+      "pos": "打野",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
-      "gameId": "贪睡小猫#23708",
-      "fee": 3.5,
-      "startRating": 1350,
-      "source": "existing verified fee prior"
+      "gameId": "小刘可有可无#14489",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "队长",
+      "row": 5,
+      "pos": "主下路ADC，副中单ADC",
+      "tier": "大师800",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
-      "gameId": "你让我感到开心#88572",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "existing verified fee prior"
+      "gameId": "圆圆居#80711",
+      "fee": 3,
+      "startRating": 1320,
+      "group": "队长",
+      "row": 6,
+      "pos": "辅助上单",
+      "tier": "翡翠4",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
-      "gameId": "糖炒黑子萌萌哒#79584",
-      "fee": 4.5,
-      "startRating": 1410,
-      "source": "existing verified fee prior"
-    },
-    {
-      "gameId": "薇薇简#73460",
-      "fee": 3.5,
-      "startRating": 1350,
-      "source": "existing verified fee prior"
+      "gameId": "T1丨BUG#0520",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "队长",
+      "row": 7,
+      "pos": "AD",
+      "tier": "大师200",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "爱吃芒果#88558",
       "fee": 6.5,
       "startRating": 1530,
-      "source": "screenshot cross-checked against match ID",
       "group": "队长",
-      "row": 8
+      "row": 8,
+      "pos": "中辅",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "枫语倦#74076",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "队长",
+      "row": 9,
+      "pos": "上 ad",
+      "tier": "钻四",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "枫语倦"
+    },
+    {
+      "gameId": "倾慕璃#66213",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "队长",
+      "row": 10,
+      "pos": "中野",
+      "tier": "大师400分",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "想你总下雨#21274",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "队长",
+      "row": 11,
+      "pos": "中野辅助",
+      "tier": "翡翠",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "ShwMaker#95570",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "队长",
+      "row": 12,
+      "pos": "中上",
+      "tier": "大师300",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "几分丧#35130",
+      "fee": 5,
+      "startRating": 1440,
+      "group": "队长",
+      "row": 13,
+      "pos": "上单 中",
+      "tier": "砖石2",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "不将就#34291",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "队长",
+      "row": 14,
+      "pos": "辅中",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "不将就"
+    },
+    {
+      "gameId": "命定之死#71129",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "队长",
+      "row": 15,
+      "pos": "上野",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "纯粹的不完整BB#37062",
       "fee": 4,
       "startRating": 1380,
-      "source": "screenshot cross-checked against match ID",
       "group": "队长",
-      "row": 16
+      "row": 16,
+      "pos": "中野",
+      "tier": "翡翠",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "fishball#11381",
       "fee": 8,
       "startRating": 1620,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 1
+      "row": 1,
+      "pos": "野辅",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "良人与苦瓜大王#99293",
+      "fee": 8,
+      "startRating": 1620,
+      "group": "成员",
+      "row": 2,
+      "pos": "口丨",
+      "tier": "巅峰赛一千五负分哥",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "Sober#45912",
       "fee": 8,
       "startRating": 1620,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 3
+      "row": 3,
+      "pos": "主ad副野",
+      "tier": "大师1000",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "宝贝青儿、#52819",
+      "fee": 8,
+      "startRating": 1620,
+      "group": "成员",
+      "row": 4,
+      "pos": "Ad打野",
+      "tier": "大师1085分",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "哈西米#0520",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 5,
+      "pos": "ad 中",
+      "tier": "大师100",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "喵三三丶#61664",
       "fee": 7.5,
       "startRating": 1590,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 6
+      "row": 6,
+      "pos": "中单 上单",
+      "tier": "一区700分",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "怪井迟#56078",
       "fee": 7.5,
       "startRating": 1590,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 7
+      "row": 7,
+      "pos": "主打野副辅助",
+      "tier": "翡翠",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "糖炒苏沫沫#68583",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 8,
+      "pos": "主中副上",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "水煮鱼#47194",
       "fee": 7.5,
       "startRating": 1590,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 9
+      "row": 9,
+      "pos": "主上单 副打野",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "樱桃小丸犊子丶#80836",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 10,
+      "pos": "补位",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "404#86645",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 11,
+      "pos": "辅助",
+      "tier": "大师900",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "reqaaaa#75017",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 12,
+      "pos": "上单 上单（打野中次要）",
+      "tier": "去年结算宗师，今年没有rank",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "狠毒公子#64374",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 13,
+      "pos": "上中",
+      "tier": "大师1000",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "我是你的布洛芬丶#70485",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 14,
+      "pos": "主中单，副打野",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "小枣小枣#0520",
+      "fee": 7.5,
+      "startRating": 1590,
+      "group": "成员",
+      "row": 15,
+      "pos": "AD",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "华浅儿#77827",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 16,
+      "pos": "ad 打野",
+      "tier": "大师200",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "满怀发烧情#38682",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 18,
+      "pos": "主打野副中单",
+      "tier": "大师五百分",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "野区练习生#85455",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 19,
+      "pos": "打野",
+      "tier": "大师仔",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "就他妈你叫霞洛啊#24396",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 20,
+      "pos": "辅助",
+      "tier": "钻一",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "愿你爱我岁岁年年#28949",
       "fee": 7,
       "startRating": 1560,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 21
+      "row": 21,
+      "pos": "主辅 副中",
+      "tier": "峡谷之巅单排466分辅助",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "愿你爱我岁岁年年#16662"
+    },
+    {
+      "gameId": "浪漫又麻煩#13767",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 22,
+      "pos": "AD",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "莲如雨止#00520",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 23,
+      "pos": "ad 打野",
+      "tier": "大师700",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "s1mplego#71348",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "成员",
+      "row": 24,
+      "pos": "上单",
+      "tier": "大师水平",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "s1mplego#7134"
+    },
+    {
+      "gameId": "小薇来信#23949",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 25,
+      "pos": "辅助",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "叶云秋#49302",
       "fee": 6.5,
       "startRating": 1530,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 27
+      "row": 26,
+      "pos": "中 上",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "ruiw林峰#83827",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 27,
+      "pos": "上单打野",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "肥肥鲨#77496",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 28,
+      "pos": "主辅助，副中单",
+      "tier": "大师581",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "风会代替我吧#20551",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 29,
+      "pos": "射",
+      "tier": "钻一54胜点",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "焦泥座人金克斯#71580",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 30,
+      "pos": "Ad，辅助",
+      "tier": "大师300",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "7iovo#32110",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 31,
+      "pos": "主上单 副中单",
+      "tier": "钻1",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "我等打野你在等啥#82687",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 32,
+      "pos": "主上单 副打野",
+      "tier": "大师400分",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "蔡徐坤#14120",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 33,
+      "pos": "打野➕中单",
+      "tier": "目前200最高700",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "蔡徐坤14120"
+    },
+    {
+      "gameId": "祈愿家国永安#54394",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 34,
+      "pos": "主上单 副中单",
+      "tier": "几年前混到过大师段位 目前钻石水平",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "倒带日记#0520",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 35,
+      "pos": "ad",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "神兔天天开心#23813",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 36,
+      "pos": "主ad 副打野",
+      "tier": "超凡大师250",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "耀眼星光不及你#86560",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 37,
+      "pos": "ad   打野",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "耀眼星光不及你"
+    },
+    {
+      "gameId": "雾藏风#26901",
+      "fee": 6.5,
+      "startRating": 1530,
+      "group": "成员",
+      "row": 38,
+      "pos": "野",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "T1Faker#00520",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 39,
+      "pos": "ad 辅助",
+      "tier": "大师350",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "樱花雨#99357",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 40,
+      "pos": "ad",
+      "tier": "最高大师50  钻石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "花仙兽开花#5555",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 41,
+      "pos": "主辅助 副中单上单ad",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "Mochi#17985",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 42,
+      "pos": "主中单 副AD",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "vae#78484",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 43,
+      "pos": "主玩ad 其他路翡翠钻石水平",
+      "tier": "大师 50 点 最高 200",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "棉暮雪#90595",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 44,
+      "pos": "打野➕中上",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "棉暮雪90595"
+    },
+    {
+      "gameId": "小鹿乱撞1th#16741",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 45,
+      "pos": "中辅",
+      "tier": "怕太高嘿死你们 算了大师吧",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "uuu#0520",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 46,
+      "pos": "ad 辅助",
+      "tier": "大师203",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "小学生坑大神啦#17192",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 47,
+      "pos": "主上 副都行",
+      "tier": "大师400",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "菊花散一桌#23515",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 48,
+      "pos": "后羿射日，ADC",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "树中叶#85270",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 49,
+      "pos": "中",
+      "tier": "大师300",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "雨下一整晚#24031",
       "fee": 6,
       "startRating": 1500,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 51
+      "row": 50,
+      "pos": "只会上单 打野很菜",
+      "tier": "翡翠三",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "uzi的司丹康#19365",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 51,
+      "pos": "辅助  ad",
+      "tier": "翡翠",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "不存在的麻衣学姐#22496",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 52,
+      "pos": "主中路，副上",
+      "tier": "翡翠1",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "摆烂就学刚子哥#34323",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 53,
+      "pos": "主辅副野",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "摆烂就学刚子哥"
+    },
+    {
+      "gameId": "Theshy#42130",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 54,
+      "pos": "打野（只玩打野）",
+      "tier": "大师200多分",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "半兽人的床边故事#32822",
       "fee": 6,
       "startRating": 1500,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 56
+      "row": 55,
+      "pos": "辅助 上单",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "gumayusi#24290",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 56,
+      "pos": "中路 辅助",
+      "tier": "超凡大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "糯米欧与猪泥耶#74243",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 57,
+      "pos": "ad 打野",
+      "tier": "砖石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "一个养蝉的男人#72382",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 58,
+      "pos": "打野中单",
+      "tier": "没打",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "Sonyegon#81507",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 59,
+      "pos": "上单",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "真神的哀叹#68614",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 60,
+      "pos": "主ad 副中单",
+      "tier": "大师 478",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "狠毒大王#82087",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 61,
+      "pos": "打野+上单+ad",
+      "tier": "钻四",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "漫天星斗#86969",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 62,
+      "pos": "主打野副中单",
+      "tier": "钻石二",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "爱会倒带#75301",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "成员",
+      "row": 63,
+      "pos": "主打野 副中单",
+      "tier": "大师400",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "不失联的爱#12516",
       "fee": 5.5,
       "startRating": 1470,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 65
+      "row": 64,
+      "pos": "主打野 副中单",
+      "tier": "最高钻一",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "鸡蛋汉堡#25809",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 65,
+      "pos": "AD 上单",
+      "tier": "翡翠",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "贪睡小鼠#48088",
       "fee": 5.5,
       "startRating": 1470,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 67
+      "row": 66,
+      "pos": "辅",
+      "tier": "4年前大师400，如今钻2",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "甜心奶糖酱丶#97558",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 67,
+      "pos": "ad中单",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "丹枫晚#56010",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 68,
+      "pos": "主ad 副打野",
+      "tier": "最高大师400",
+      "source": "第四届选人表（存档）Excel核对"
     },
     {
       "gameId": "刘兮雅#22450",
       "fee": 5.5,
       "startRating": 1470,
-      "source": "screenshot cross-checked against match ID",
       "group": "成员",
-      "row": 71
+      "row": 69,
+      "pos": "辅助",
+      "tier": "大师45",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "刘兮雅22450"
+    },
+    {
+      "gameId": "uzi#40185",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 70,
+      "pos": "主ad副其他都行",
+      "tier": "大师300",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "贪吃乌云#50063",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 71,
+      "pos": "ad",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "LnArvin#45567",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 72,
+      "pos": "中",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "坠入热河#95990",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 73,
+      "pos": "辅助玩得多",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "Rue#00520",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 74,
+      "pos": "野中",
+      "tier": "灵活大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "你让我感到开心#88572",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 75,
+      "pos": "中上",
+      "tier": "大师0",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "锐锐不雯#53416",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 76,
+      "pos": "中辅",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "一大大怪将军一#84728",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 77,
+      "pos": "只玩打野",
+      "tier": "钻二",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "pear#56646",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 78,
+      "pos": "ad",
+      "tier": "钻一",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "MMZ#16948",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "成员",
+      "row": 79,
+      "pos": "上单",
+      "tier": "大师水平",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "Diiga#80538",
+      "fee": 5,
+      "startRating": 1440,
+      "group": "成员",
+      "row": 80,
+      "pos": "中上",
+      "tier": "璀璨钻石4",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "困了鱼#56417",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "成员",
+      "row": 81,
+      "pos": "AD+上单",
+      "tier": "连续多个赛段翡翠",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "糖炒黑子萌萌哒#79584",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "成员",
+      "row": 82,
+      "pos": "主下路副打野",
+      "tier": "钻石",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "糖黑子/糖炒黑子萌萌哒"
+    },
+    {
+      "gameId": "枣泥糕uwu#74688",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "成员",
+      "row": 83,
+      "pos": "理论上常用是射辅 但是这届我想打中啊",
+      "tier": "最高1000+ 中路人机水平",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "不祥之刃#74859",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "成员",
+      "row": 84,
+      "pos": "中单",
+      "tier": "翡翠1",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "折射荒芜#14126",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "成员",
+      "row": 85,
+      "pos": "主ad副中单",
+      "tier": "铂金1",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "小鹿挽#51457",
+      "fee": 4.5,
+      "startRating": 1410,
+      "group": "成员",
+      "row": 86,
+      "pos": "辅助     中单（不太厉害）",
+      "tier": "现在钻石     上赛季大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "薇薇简#73460",
+      "fee": 3.5,
+      "startRating": 1350,
+      "group": "成员",
+      "row": 87,
+      "pos": "上路 ad",
+      "tier": "黄金",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "贪睡小猫#23708",
+      "fee": 3.5,
+      "startRating": 1350,
+      "group": "成员",
+      "row": 88,
+      "pos": "中+野",
+      "tier": "翡翠1",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "atgr1584#14177",
+      "fee": 3.5,
+      "startRating": 1350,
+      "group": "成员",
+      "row": 89,
+      "pos": "主上副中",
+      "tier": "翡翠4，钻石四是糖黑子打的，钻石三是萨达程打的",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "星野漫漫#14509",
+      "fee": 3.5,
+      "startRating": 1350,
+      "group": "成员",
+      "row": 90,
+      "pos": "辅助",
+      "tier": "大师（别人打的，真实水平翡翠左右）",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "醉卧浮生散尽余温#42536",
+      "fee": 3,
+      "startRating": 1320,
+      "group": "成员",
+      "row": 91,
+      "pos": "全能，最近主中单副上单",
+      "tier": "翡翠",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "桃之夭夭",
+      "fee": 3,
+      "startRating": 1320,
+      "group": "成员",
+      "row": 92,
+      "pos": "辅助",
+      "tier": "翡翠到钻四93",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "南京土菜主#37922",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "替补",
+      "row": 1,
+      "pos": "全能",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "南京土菜主#37922 （替补）"
+    },
+    {
+      "gameId": "Crisp#36952",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "替补",
+      "row": 2,
+      "pos": "主辅助副中单",
+      "tier": "大师500",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "Crisp#36952（花钱找人打的）"
+    },
+    {
+      "gameId": "向阳而生#30558",
+      "fee": 7,
+      "startRating": 1560,
+      "group": "替补",
+      "row": 3,
+      "pos": "中",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "向阳而生"
+    },
+    {
+      "gameId": "温如初#56231",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "替补",
+      "row": 4,
+      "pos": "主ad  副辅助",
+      "tier": "大师20",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "逐寒烟#23272",
+      "fee": 6,
+      "startRating": 1500,
+      "group": "替补",
+      "row": 5,
+      "pos": "主打野副上单",
+      "tier": "大师",
+      "source": "第四届选人表（存档）Excel核对"
+    },
+    {
+      "gameId": "怎么会舍得放弃i#45111",
+      "fee": 5.5,
+      "startRating": 1470,
+      "group": "替补",
+      "row": 6,
+      "pos": "射上",
+      "tier": "钻石四",
+      "source": "第四届选人表（存档）Excel核对",
+      "excelId": "怎么会舍得放弃 i#45111"
+    },
+    {
+      "gameId": "蓝风铃#94187",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "existing verified fee prior",
+      "group": "历史核对"
     },
     {
       "gameId": "DeAnima#65439",
@@ -394,99 +1164,6 @@
       "source": "screenshot cross-checked against match ID",
       "group": "成员",
       "row": 74
-    },
-    {
-      "gameId": "Rue#00520",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "screenshot cross-checked against match ID",
-      "group": "成员",
-      "row": 76
-    },
-    {
-      "gameId": "一大大怪将军一#84728",
-      "fee": 5.5,
-      "startRating": 1470,
-      "source": "screenshot cross-checked against match ID",
-      "group": "成员",
-      "row": 79
-    },
-    {
-      "gameId": "simplesage#7134",
-      "fee": 7,
-      "startRating": 1560,
-      "source": "user-confirmed screenshot",
-      "group": "成员",
-      "row": 25
-    },
-    {
-      "gameId": "7love#1210",
-      "fee": 6.5,
-      "startRating": 1530,
-      "source": "user-confirmed screenshot",
-      "group": "成员",
-      "row": 32
-    },
-    {
-      "gameId": "gemmasu#24290",
-      "fee": 6,
-      "startRating": 1500,
-      "source": "user-confirmed screenshot",
-      "group": "成员",
-      "row": 57
     }
-  ],
-  "pendingImageRows": {
-    "captains": [
-      9,
-      10,
-      11,
-      12
-    ],
-    "members": [
-      4,
-      5,
-      11,
-      12,
-      13,
-      14,
-      15,
-      19,
-      20,
-      24,
-      28,
-      29,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      45,
-      52,
-      54,
-      55,
-      58,
-      60,
-      61,
-      62,
-      63,
-      64,
-      66,
-      72,
-      75,
-      80,
-      82,
-      85,
-      86,
-      87,
-      88,
-      92,
-      93,
-      94
-    ],
-    "substitutes": "截图下方替补名单不完整；待进一步核对。"
-  }
+  ]
 }
